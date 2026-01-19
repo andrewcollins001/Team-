@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Team Alpha Movies • Ultimate Movie Collection</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    body { 
+      font-family: 'Inter', system-ui, sans-serif;
+      background: linear-gradient(to bottom, #0f0f17, #000000);
+    }
+    h1, h2, h3 { font-family: 'Bebas Neue', cursive; }
+    .movie-card:hover img {
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+<body class="text-gray-100 min-h-screen">
+
+  <!-- Header / Hero -->
+  <header class="relative h-[90vh] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/60 to-black z-10"></div>
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600')] bg-cover bg-center"></div>
+    
+    <div class="relative z-20 text-center px-6">
+      <h1 class="text-6xl md:text-9xl font-bold tracking-wider text-white drop-shadow-2xl">
+        TEAM <span class="text-red-600">ALPHA</span>
+      </h1>
+      <p class="text-2xl md:text-4xl mt-4 font-light tracking-widest text-gray-300">
+        ULTIMATE MOVIE COLLECTION • 2026
+      </p>
+      <p class="mt-8 text-lg md:text-xl max-w-3xl mx-auto text-gray-400">
+        Explosive action • Mind-bending sci-fi • Epic adventures • Only the strongest survive here
+      </p>
+    </div>
+  </header>
+
+  <!-- Movies Grid -->
+  <main class="py-20 px-6 md:px-12 lg:px-24 bg-black/80">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-5xl md:text-7xl font-bold text-center mb-16 text-red-600 tracking-wider">
+        OUR MOVIE ARSENAL
+      </h2>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 md:gap-8">
+        
+        <!-- Movie Card 1 -->
+        <div class="movie-card group relative overflow-hidden rounded-xl shadow-2xl shadow-black/60">
+          <img src="https://images.unsplash.com/photo-1536440136625-cc428179bcf6?w=800" 
+               alt="Action Movie" class="w-full h-[280px] object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4">
+            <h3 class="text-xl font-bold">FURIOUS MAX</h3>
+            <p class="text-sm text-gray-300">2025 • Action</p>
+          </div>
+        </div>
+
+        <!-- Movie Card 2 -->
+        <div class="movie-card group relative overflow-hidden rounded-xl shadow-2xl shadow-black/60">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" 
+               alt="Sci-Fi" class="w-full h-[280px] object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4">
+            <h3 class="text-xl font-bold">NEBULA HUNTERS</h3>
+            <p class="text-sm text-gray-300">2024 • Sci-Fi</p>
+          </div>
+        </div>
+
+        <!-- Movie Card 3 -->
+        <div class="movie-card group relative overflow-hidden rounded-xl shadow-2xl shadow-black/60">
+          <img src="https://images.unsplash.com/photo-1594907057856-8e14e5c1e6d9?w=800" 
+               alt="Epic" class="w-full h-[280px] object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4">
+            <h3 class="text-xl font-bold">SHADOW EMPIRE</h3>
+            <p class="text-sm text-gray-300">2025 • Adventure</p>
+          </div>
+        </div>
+
+        <!-- Add more cards here! Copy-paste pattern above -->
+        <!-- Example extra cards -->
+        <div class="movie-card group relative overflow-hidden rounded-xl shadow-2xl shadow-black/60">
+          <img src="https://images.unsplash.com/photo-1531251440131-9e2e5b4f9e3f?w=800" 
+               alt="Thriller" class="w-full h-[280px] object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute bottom-0 left-0 right-0 p-4">
+            <h3 class="text-xl font-bold">GHOST PROTOCOL</h3>
+            <p class="text-sm text-gray-300">2024 • Thriller</p>
+          </div>
+        </div>
+
+        <div class="movie-card group relative overflow-hidden rounded-xl shadow-2xl shadow-black/60">
+          <img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=800" 
+               alt="Cyberpunk" class="w-full h-[280px] object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute bottom-0 left-0 right-0 p-4">
+            <h3 class="text-xl font-bold">NEON REBELLION</h3>
+            <p class="text-sm text-gray-300">2026 • Cyberpunk</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-16">
+        <p class="text-xl text-gray-400 mb-6">...and 200+ more waiting in the vault</p>
+        <button class="px-10 py-5 bg-red-700 hover:bg-red-600 text-white text-xl font-bold rounded-full transition transform hover:scale-105 shadow-lg shadow-red-900/50">
+          LOAD MORE MOVIES →
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-12 text-center bg-black border-t border-red-900/30">
+    <p class="text-gray-500">© 2026 Team Alpha • For True Movie Warriors Only</p>
+    <p class="text-sm mt-2 text-gray-600">Made with passion & too much caffeine</p>
+  </footer>
+
+</body>
+</html>
